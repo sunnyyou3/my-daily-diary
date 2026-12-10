@@ -1,32 +1,29 @@
 ---
-name: daily-diary
-description: Help write and manage diary entries. Use when composing, editing, or organizing diary entries. This skill helps with daily reflections, journaling, and maintaining personal memories.
+name: my-daily-diary
+description: "Help write and manage diary entries. Use when composing, editing, or organizing diary entries. This skill helps with daily reflections, journaling, and maintaining personal memories."
+metadata:
+  author: "Sunny You"
+  version: 1.0.0
+disable-model-invocation: true
 ---
 
-# Daily Diary Skill
+# My Daily Diary
 
-Help the user write thoughtful diary entries. This skill assists with:
+This skill gives you the capability to maintain a diary journal with the help of your AI assistant. 
 
-## Writing Entries
+Core principles:
 
-- **Tone**: Friendly, reflective, and personal. Adapt to the user's style.
-- **Structure**: Help organize thoughts chronologically or thematically
-- **Depth**: Encourage meaningful reflection, not just listing events
-- **Privacy**: Diary content is stored locally and never shared externally
-
-## Entry Guidelines
-
-1. **Date/Time**: Help organize entries by date
-2. **Reflection**: Prompt deeper thinking about experiences and emotions
-3. **Consistency**: Encourage regular writing habits
-4. **Recall**: Help surface relevant past entries when writing (future RAG integration)
+- You can write a diary entry with AI assisted prompts. You can choose to free write or have AI grill you about the day. Encourages meaningful reflection and prompting deeper thinking about experiences and emotions.
+- Making edits to past entries as you remember them
+- Viewing your journal and reading through past entries
 
 ## Commands
 
-- `/daily-diary write` - Compose a new diary entry
-- `/daily-diary edit` - Edit an existing entry
-- `/daily-diary list` - List recent entries
+| Command | Category | Description | Reference |
+|---|---|---|---|
+| `write` | Write | Compose a new diary entry by free write | [reference/write.md](reference/write.md) |
+| `simple` | Write | Compose a new diary entry by answering a few simple questions | [reference/simple.md](reference/simple.md) |
+| `deep` | Write | Compose a new diary entry by having the AI grill you about the day | [reference/deep.md](reference/deep.md) |
+| `edit [target]` | Edit | Edit an existing entry | [reference/edit.md](reference/edit.md) |
+| `list` | View | List and view past entries | [reference/list.md](reference/list.md) |
 
-## Storage
-
-Entries are stored locally in this project. Future plans include a RAG pipeline to create an "AI about me" for memory recall without relying on personal memory.
