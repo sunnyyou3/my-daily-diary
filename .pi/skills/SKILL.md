@@ -54,7 +54,7 @@ If the command is unknown:
 | `simple` | Write | Compose a new diary entry by answering a few simple questions | [reference/simple.md](reference/simple.md) |
 | `deep` | Write | Compose a new diary entry by having the AI grill you about the day | [reference/deep.md](reference/deep.md) |
 | `edit [target]` | Edit | Edit an existing entry | [reference/edit.md](reference/edit.md) |
-| `list` | View | List and view past entries | [reference/list.md](reference/list.md) |
+| `view [target]` | View | List and view past entries | [reference/list.md](reference/list.md) |
 
 ## Command Implementations
 
